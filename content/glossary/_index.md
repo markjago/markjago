@@ -1,8 +1,10 @@
 ---
-title: Glossary
+title: Philosophy Glossary
 weight: 60
-about: Technical terms defined and explained.
-menu: main 
+about: A-Z video explainers of the difficult concepts and 'isms' that crop up in philosophy.
+menu: main
 ---
+
+A-Z video explainers of the difficult concepts and *isms* that crop up in philosophy.
 
 {{< glossary >}}

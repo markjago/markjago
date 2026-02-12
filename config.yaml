@@ -1,7 +1,3 @@
 # config.yaml
-baseURL: https://truthmakersemantics.github.io/
-title: Truthmaker Semantics
-markup:
-  goldmark:
-    renderer:
-      unsafe: true
+baseURL: https://www.markjago.net/
+title: Mark Jago

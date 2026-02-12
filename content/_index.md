@@ -1,6 +1,6 @@
 ---
-title: Truthmaker Semantics
+title: Mark Jago
 teaser: |
-    "A new philosophical approach to questions about meaning, with applications in logic and philosophy of language."
+    "Philosopher and "logician"
 math: true
 ---

@@ -1,0 +1,109 @@
+{{ $articles := $.Site.Data.articles }}
+{{ $allArticles := $articles.main | append $articles.reviews }}
+{{ $sortedArticles := sort $allArticles "year" "desc" }}
+
+<!-- Topic Filter Buttons -->
+<div class="article-filters">
+  <button class="topic-btn active" data-topic="all">All Articles</button>
+  <button class="topic-btn" data-topic="Logic">Logic</button>
+  <button class="topic-btn" data-topic="Metaphysics">Metaphysics</button>
+  <button class="topic-btn" data-topic="Epistemology">Epistemology</button>
+  <button class="topic-btn" data-topic="Philosophy of Language">Philosophy of Language</button>
+  <button class="topic-btn" data-topic="Philosophy of Mind">Philosophy of Mind</button>
+  <button class="topic-btn" data-topic="Truthmaker Semantics">Truthmaker Semantics</button>
+  <button class="topic-btn" data-topic="Impossible Worlds">Impossible Worlds</button>
+  <button class="topic-btn" data-topic="Modality">Modality</button>
+  <button class="topic-btn" data-topic="Grounding & Fundamentality">Grounding & Fundamentality</button>
+  <button class="topic-btn" data-topic="Relevant Logic">Relevant Logic</button>
+  <button class="topic-btn" data-topic="Hyperintensionality">Hyperintensionality</button>
+</div>
+
+<!-- All Articles -->
+<div id="articles-container">
+  {{ $currentYear := 0 }}
+  {{ range $sortedArticles }}
+    {{ if ne .year $currentYear }}
+      {{ $currentYear = .year }}
+      <h3 class="year-heading" data-year="{{ .year }}">{{ .year }}</h3>
+    {{ end }}
+    {{ $topicsJSON := .topics | jsonify }}
+    <div class="article-item" data-topics='{{ $topicsJSON }}'>
+      {{ if .link }}
+        <a href="{{ .link }}" target="_blank">
+          <span class="paper_title">{{ .title }}</span>
+        </a>
+      {{ else }}
+        <span class="paper_title">{{ .title }}</span>
+      {{ end }}
+      {{ if .publication }}
+        <p class="paper_details">
+          {{ .publication | safeHTML }}
+          {{ if .link }}
+            <a href="{{ .link }}" target="_blank" class="philpapers-link">[PhilPapers]</a>
+          {{ end }}
+        </p>
+      {{ end }}
+    </div>
+  {{ end }}
+</div>
+
+<!-- JavaScript for filtering -->
+<script>
+(function() {
+  const buttons = document.querySelectorAll('.topic-btn');
+  const articles = document.querySelectorAll('.article-item');
+  const yearHeadings = document.querySelectorAll('.year-heading');
+
+  function filterArticles(topic) {
+    // Show all articles if "all" is selected
+    if (topic === 'all') {
+      articles.forEach(article => {
+        article.style.display = '';
+      });
+      yearHeadings.forEach(heading => {
+        heading.style.display = '';
+      });
+      return;
+    }
+
+    // Filter articles by topic
+    articles.forEach(article => {
+      const topics = JSON.parse(article.getAttribute('data-topics') || '[]');
+      if (topics.includes(topic)) {
+        article.style.display = '';
+      } else {
+        article.style.display = 'none';
+      }
+    });
+
+    // Hide year headings with no visible articles
+    yearHeadings.forEach(heading => {
+      // Check if any articles after this heading are visible
+      let hasVisibleArticles = false;
+      let nextElement = heading.nextElementSibling;
+      while (nextElement && !nextElement.classList.contains('year-heading')) {
+        if (nextElement.classList.contains('article-item') && nextElement.style.display !== 'none') {
+          hasVisibleArticles = true;
+          break;
+        }
+        nextElement = nextElement.nextElementSibling;
+      }
+
+      heading.style.display = hasVisibleArticles ? '' : 'none';
+    });
+  }
+
+  // Add click handlers to buttons
+  buttons.forEach(button => {
+    button.addEventListener('click', function() {
+      // Update active state
+      buttons.forEach(btn => btn.classList.remove('active'));
+      this.classList.add('active');
+
+      // Filter articles
+      const topic = this.getAttribute('data-topic');
+      filterArticles(topic);
+    });
+  });
+})();
+</script>

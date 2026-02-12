@@ -65,6 +65,11 @@ p.dropcaps::first-letter {
   line-height: 1;
 }
 
+span.dropcaps {
+  color: var(--links);
+  font-weight: bold;
+}
+
 a {
   text-decoration: none;
   color: var(--links);
@@ -88,6 +93,8 @@ a:hover {
   }
 
 .box-body {}
+
+.spacer {margin-bottom: 150px;}
 
 /* Menu */
 
@@ -194,6 +201,86 @@ a.menu-title:hover {
 .copyright p {
     color: var(--greytext);
     font-size:0.7em;
+}
+
+/* Publications list */
+
+.paper_title {
+  font-size: 1.2em;
+  font-weight: 600;
+}
+
+
+/* Article Filters */
+
+.article-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-bottom: 2em;
+  margin-top: 1em;
+}
+
+.topic-btn {
+  background-color: transparent;
+  color: var(--text);
+  border: 1px solid var(--text);
+  padding: 0.5em 1em;
+  font-size: 0.85em;
+  font-family: "Roboto", sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 0;
+  white-space: nowrap;
+}
+
+.topic-btn:hover {
+  background-color: var(--links);
+  color: var(--background);
+  border-color: var(--links);
+}
+
+.topic-btn.active {
+  background-color: var(--links);
+  color: var(--background);
+  border-color: var(--links);
+  font-weight: 600;
+}
+
+.article-item {
+  margin-bottom: 1.5em;
+  transition: opacity 0.2s ease;
+}
+
+.article-item a {
+  text-decoration: none;
+}
+
+.article-item a .paper_title {
+  color: var(--links);
+}
+
+.article-item a:hover .paper_title {
+  background-color: var(--links);
+  color: var(--background);
+}
+
+.philpapers-link {
+  font-size: 0.75em;
+  margin-left: 0.5em;
+  color: var(--greytext);
+}
+
+.philpapers-link:hover {
+  color: var(--background);
+  background-color: var(--links);
+}
+
+@media (max-width: 576px) {
+  .topic-btn {
+    font-size: 0.8em;
+    padding: 0.4em 0.8em;
+  }
 }
 
 /*.box {background-color: rgba(255, 255, 255, 0.1);}

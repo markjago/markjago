@@ -1,0 +1,485 @@
+# Academic articles with topic tags for filtering
+# Topics: Logic, Metaphysics, Epistemology, Philosophy of Language, Philosophy of Mind,
+#         Truthmaker Semantics, Impossible Worlds, Modality, Grounding & Fundamentality,
+#         Relevant Logic, Hyperintensionality
+
+main:
+  - title: "Quotation"
+    year: 2026
+    publication: "with Andrea Raimondi, in International Encyclopedia of Language and Linguistics, 3rd ed., ed. Nesi and Milin, Elsevier"
+    topics: ["Philosophy of Language"]
+    type: "article"
+
+  - title: "Truthmaker Semantics in Linguistics"
+    year: 2026
+    publication: "In International Encyclopedia of Language and Linguistics, 3rd ed., ed. Nesi and Milin, Elsevier"
+    link: "https://philpapers.org/rec/JAGTSI"
+    topics: ["Truthmaker Semantics", "Philosophy of Language"]
+    type: "article"
+
+  - title: "Making it Exact"
+    year: 2026
+    publication: "Philosophical Studies"
+    link: "https://philarchive.org/rec/JAGMIE-2"
+    topics: ["Logic", "Truthmaker Semantics"]
+    type: "article"
+
+  - title: "Knowing What It Is"
+    year: 2025
+    publication: "Philosophical Studies 182(9): 2387–2402"
+    link: "https://philpapers.org/rec/JAGKWI"
+    topics: ["Epistemology", "Grounding & Fundamentality"]
+    type: "article"
+
+  - title: "Belief in Truthmaker Semantics"
+    year: 2024
+    publication: "Synthese 204(123)"
+    link: "https://philpapers.org/rec/JAGBIT"
+    topics: ["Truthmaker Semantics", "Epistemology", "Philosophy of Mind"]
+    type: "article"
+
+  - title: "On Ways of Being True"
+    year: 2023
+    publication: "Synthese 202(1): 1–16"
+    link: "https://philpapers.org/rec/JAGOWO"
+    topics: ["Truthmaker Semantics", "Metaphysics"]
+    type: "article"
+
+  - title: "Mumford on Absence & Nothing"
+    year: 2023
+    publication: "with Andrea Raimondi, Analysis 83(1): 186–197"
+    topics: ["Metaphysics"]
+    type: "article"
+
+  - title: "Conjunctive and Disjunctive Parts"
+    year: 2023
+    publication: "In Outstanding Contributions to Logic: Kit Fine, ed. Faroldi and van de Putte, Springer, chapter 9"
+    link: "https://philarchive.org/archive/JAGCAD"
+    topics: ["Metaphysics", "Logic"]
+    type: "article"
+
+  - title: "The Truthmaker Account of Propositions"
+    year: 2023
+    publication: "In The Routledge Handbook of Propositions, ed. Tillman and Murray, Routledge, chapter 12"
+    topics: ["Truthmaker Semantics", "Philosophy of Language"]
+    type: "article"
+
+  - title: "Which Fitch?"
+    year: 2021
+    publication: "Analysis 81(3): 436–439"
+    link: "https://philpapers.org/rec/JAGWF"
+    topics: ["Epistemology", "Logic"]
+    type: "article"
+
+  - title: "Wellbeing, Values, and Planning in Environmental Management"
+    year: 2021
+    publication: "with Ken Wallace, David Pannell, and Milena Kiatkoski Kim, Journal of Environmental Management 277"
+    topics: []
+    type: "article"
+
+  - title: "Truthmaker Semantics for Relevant Logic"
+    year: 2020
+    publication: "Journal of Philosophical Logic 49(4): 681–702"
+    link: "https://philpapers.org/archive/JAGTSF.pdf"
+    topics: ["Truthmaker Semantics", "Relevant Logic", "Logic"]
+    type: "article"
+
+  - title: "A Short Argument for Truthmaker Maximalism"
+    year: 2020
+    publication: "Analysis 80(1): 40–44"
+    link: "https://philpapers.org/rec/JAGASA"
+    topics: ["Truthmaker Semantics", "Metaphysics"]
+    type: "article"
+
+  - title: "Classifying Human Wellbeing Values for Planning the Conservation and Use of Natural Resources"
+    year: 2020
+    publication: "with Ken Wallace, Milena Kim, Abbie Rogers, and David Pannell, Journal of Environmental Management 256"
+    topics: []
+    type: "article"
+
+  - title: "Private Schools and Queue-Jumping: A Reply to White"
+    year: 2020
+    publication: "with Ian James Kidd, Journal of Philosophy of Education 54(5): 1201–1205"
+    topics: []
+    type: "article"
+
+  - title: "Logic for Exact Entailment"
+    year: 2019
+    publication: "with Kit Fine, Review of Symbolic Logic 12(3): 536–556"
+    link: "https://philpapers.org/rec/FINLFE-5"
+    topics: ["Logic", "Truthmaker Semantics", "Relevant Logic"]
+    type: "article"
+
+  - title: "Material Objects and Essential Bundle Theory"
+    year: 2018
+    publication: "with Stephen Barker, Philosophical Studies 175: 2969–2986"
+    link: "https://philpapers.org/rec/BARMOA-2"
+    topics: ["Metaphysics", "Grounding & Fundamentality"]
+    type: "article"
+
+  - title: "Essential Bundle Theory and Modality"
+    year: 2018
+    publication: "Synthese"
+    link: "https://philpapers.org/rec/JAGEBT"
+    topics: ["Metaphysics", "Modality", "Grounding & Fundamentality"]
+    type: "article"
+
+  - title: "Knowing How Things Might Have Been"
+    year: 2018
+    publication: "Synthese"
+    link: "https://philpapers.org/rec/JAGKHT"
+    topics: ["Epistemology", "Modality"]
+    type: "article"
+
+  - title: "From Nature to Grounding"
+    year: 2018
+    publication: "In Reality and its Structure: Essays in Fundamentality, ed. Ricki Bliss and Graham Priest, Oxford University Press, chapter 10"
+    link: "https://philpapers.org/rec/JAGFNT"
+    topics: ["Grounding & Fundamentality", "Metaphysics"]
+    type: "article"
+
+  - title: "Modal Realism, Still At Your Convenience"
+    year: 2017
+    publication: "with Harold Noonan, Analysis 77(2): 299–303"
+    link: "https://philpapers.org/rec/NOOMRS"
+    topics: ["Modality", "Metaphysics"]
+    type: "article"
+
+  - title: "Propositions as Truthmaker Conditions"
+    year: 2017
+    publication: "Argumenta 2: 293–308"
+    link: "https://philarchive.org/rec/JAGPAT-2"
+    topics: ["Truthmaker Semantics", "Philosophy of Language"]
+    type: "article"
+
+  - title: "Category Mistakes: A Barrier to Effective Environmental Management"
+    year: 2017
+    publication: "with Ken Wallace, Journal of Environmental Management"
+    topics: []
+    type: "article"
+
+  - title: "Advanced Modalizing Problems"
+    year: 2016
+    publication: "Mind 125(499): 627–642"
+    link: "https://philpapers.org/archive/JAGAMP.pdf"
+    topics: ["Modality", "Epistemology"]
+    type: "article"
+
+  - title: "Alethic Undecidability Doesn't Solve the Liar"
+    year: 2016
+    publication: "Analysis 76(3): 278–283"
+    link: "https://philpapers.org/rec/JAGAUD-2"
+    topics: ["Logic", "Philosophy of Language"]
+    type: "article"
+
+  - title: "Essence and the Grounding Problem"
+    year: 2016
+    publication: "In Reality Making, ed. M. Jago, Oxford University Press"
+    link: "https://philpapers.org/rec/JAGEAT"
+    topics: ["Grounding & Fundamentality", "Metaphysics"]
+    type: "article"
+
+  - title: "Introduction"
+    year: 2016
+    publication: "In Reality Making, ed. M. Jago, Oxford University Press"
+    topics: ["Grounding & Fundamentality", "Metaphysics"]
+    type: "article"
+
+  - title: "Hyperintensional Propositions"
+    year: 2015
+    publication: "Synthese 192(3): 585–601"
+    link: "https://philpapers.org/archive/jaghp.pdf"
+    topics: ["Hyperintensionality", "Philosophy of Language"]
+    type: "article"
+
+  - title: "The Problem of Rational Knowledge"
+    year: 2014
+    publication: "Erkenntnis 79(6): 1151–1168"
+    link: "https://philarchive.org/archive/JAGTPO"
+    topics: ["Epistemology"]
+    type: "article"
+
+  - title: "Monism and Material Constitution"
+    year: 2014
+    publication: "with Stephen Barker, Pacific Philosophical Quarterly 95: 189–204"
+    link: "https://philpapers.org/archive/JAGMAM"
+    topics: ["Metaphysics"]
+    type: "article"
+
+  - title: "Impossible Worlds"
+    year: 2013
+    publication: "Noûs 49(4): 713–728"
+    link: "https://philpapers.org/rec/JAGIW"
+    topics: ["Impossible Worlds", "Modality", "Metaphysics"]
+    type: "article"
+
+  - title: "The Cost of Truthmaker Maximalism"
+    year: 2013
+    publication: "Canadian Journal of Philosophy 43(4): 460–474"
+    link: "https://philpapers.org/rec/JAGTCO-4"
+    topics: ["Truthmaker Semantics", "Metaphysics"]
+    type: "article"
+
+  - title: "Against Yagisawa's Modal Realism"
+    year: 2013
+    publication: "Analysis 73(1): 10–17"
+    link: "https://philpapers.org/rec/JAGAYM"
+    topics: ["Modality", "Metaphysics"]
+    type: "article"
+
+  - title: "Recent Work in Relevant Logic"
+    year: 2013
+    publication: "Analysis 73(3): 526–541"
+    link: "https://philarchive.org/archive/JAGRWI"
+    topics: ["Relevant Logic", "Logic"]
+    type: "article"
+
+  - title: "The Content of Deduction"
+    year: 2013
+    publication: "Journal of Philosophical Logic 42(2): 317–334"
+    link: "https://philpapers.org/rec/JAGTCO-2"
+    topics: ["Logic", "Epistemology"]
+    type: "article"
+
+  - title: "Are Impossible Worlds Trivial?"
+    year: 2013
+    publication: "In The 2012 Logica Yearbook, ed. Vit Puncochar and Petr Svarny, Filosophia"
+    link: "https://philpapers.org/rec/JAGAIW"
+    topics: ["Impossible Worlds", "Logic"]
+    type: "article"
+
+  - title: "The Non-Maximalist's Dilemma"
+    year: 2012
+    publication: "Mind 121(484): 903–918"
+    link: "https://philpapers.org/rec/JAGTTN"
+    topics: ["Truthmaker Semantics", "Metaphysics"]
+    type: "article"
+
+  - title: "Being Positive About Negative Facts"
+    year: 2012
+    publication: "with Stephen Barker, Philosophy & Phenomenological Research 85(1): 117–138"
+    link: "https://philpapers.org/archive/JAGBPA"
+    topics: ["Metaphysics", "Truthmaker Semantics"]
+    type: "article"
+
+  - title: "The Problem with Truthmaker-Gap Epistemicism"
+    year: 2012
+    publication: "Thought 1(4): 320–329"
+    link: "https://philpapers.org/rec/JAGTPW"
+    topics: ["Truthmaker Semantics", "Epistemology"]
+    type: "article"
+
+  - title: "The Accidental Properties of Numbers and Properties"
+    year: 2012
+    publication: "with Harold Noonan, Thought 1(2): 134–140"
+    link: "https://philpapers.org/rec/NOOTAP"
+    topics: ["Metaphysics", "Modality"]
+    type: "article"
+
+  - title: "Constructing Worlds"
+    year: 2012
+    publication: "Synthese 189(1): 59–74"
+    link: "https://philpapers.org/rec/JAGCW"
+    topics: ["Modality", "Impossible Worlds"]
+    type: "article"
+
+  - title: "Introduction to Propositions and Same-Saying"
+    year: 2012
+    publication: "with Rachael Briggs, Synthese 189(1): 1–10"
+    link: "https://philpapers.org/rec/BRIPAS-2"
+    topics: ["Philosophy of Language"]
+    type: "article"
+
+  - title: "Setting the Facts Straight"
+    year: 2011
+    publication: "Journal of Philosophical Logic 40(1): 33–54"
+    link: "https://philpapers.org/rec/JAGSTF-2"
+    topics: ["Metaphysics", "Logic"]
+    type: "article"
+
+  - title: "Closure on Knowability"
+    year: 2010
+    publication: "Analysis 70(4): 648–659"
+    link: "https://philpapers.org/archive/JAGCOK"
+    topics: ["Epistemology", "Logic"]
+    type: "article"
+
+  - title: "Relevant Logic"
+    year: 2010
+    publication: "In Key Terms in Logic, ed. J. Williamson & F. Russo, pp. 61–62"
+    topics: ["Relevant Logic", "Logic"]
+    type: "article"
+
+  - title: "Nonmonotonic Logic"
+    year: 2010
+    publication: "In Key Terms in Logic, ed. J. Williamson & F. Russo, pp. 52–54"
+    topics: ["Logic"]
+    type: "article"
+
+  - title: "The Conjunction and Disjunction Theses"
+    year: 2009
+    publication: "Mind 118: 411–415"
+    link: "https://philarchive.org/archive/JAGTCA"
+    topics: ["Metaphysics", "Logic"]
+    type: "article"
+
+  - title: "Logical Information and Epistemic Space"
+    year: 2009
+    publication: "Synthese 167(2): 327–341"
+    link: "https://philpapers.org/rec/JAGLIA"
+    topics: ["Epistemology", "Logic"]
+    type: "article"
+
+  - title: "Epistemic Logic for Rule-Based Agents"
+    year: 2009
+    publication: "Journal of Logic, Language and Information 18(1): 131–158"
+    link: "https://philpapers.org/rec/JAGELF"
+    topics: ["Epistemology", "Logic", "Philosophy of Mind"]
+    type: "article"
+
+  - title: "Resources in Epistemic Logic"
+    year: 2009
+    publication: "In Dimensions of Logical Concepts, ed. J-Y. Béziau & A. Costa-Leite, Coleção CLE vol. 55, pp. 11–33"
+    topics: ["Epistemology", "Logic"]
+    type: "article"
+
+  - title: "Preference-Based Belief Revision for Rule-Based Agents"
+    year: 2008
+    publication: "with Natasha Alechina and Brian Logan, Synthese 165(2): 159–177"
+    topics: ["Epistemology", "Philosophy of Mind"]
+    type: "article"
+
+  - title: "Narrow Content and Rationality"
+    year: 2008
+    publication: "In The 2007 Logica Yearbook, ed. Michal Peliš, Filosophia, pp. 43–54"
+    link: "https://philpapers.org/rec/JAGNCA"
+    topics: ["Philosophy of Mind", "Philosophy of Language"]
+    type: "article"
+
+  - title: "Verifying Space and Time Requirements for Resource-Bounded Agents"
+    year: 2007
+    publication: "with N. Alechina, P. Bertoli, C. Ghidini, B. Logan and L. Serafini, in Model Checking and Artificial Intelligence, LNAI 4428, Springer, pp. 19–34"
+    link: "https://philpapers.org/rec/ALEVSA"
+    topics: ["Epistemology", "Logic"]
+    type: "article"
+
+  - title: "Hintikka and Cresswell on Logical Omniscience"
+    year: 2007
+    publication: "Logic & Logical Philosophy 15(4): 325–354"
+    link: "https://philpapers.org/rec/JAGHAC"
+    topics: ["Epistemology", "Logic"]
+    type: "article"
+
+  - title: "Imagine the Possibilities: Information without Overload"
+    year: 2006
+    publication: "Logique et Analyse 49(196): 345–371"
+    link: "https://philpapers.org/rec/JAGITP"
+    topics: ["Epistemology", "Logic"]
+    type: "article"
+
+  - title: "Automating Belief Revision for AgentSpeak"
+    year: 2006
+    publication: "with N. Alechina, R. Bordini, J. Hübner, B. Logan, in DALT 4, LNCS 4327, Springer, pp. 1–16"
+    topics: ["Epistemology", "Philosophy of Mind"]
+    type: "article"
+
+  - title: "Resource-Bounded Belief Revision and Contraction"
+    year: 2006
+    publication: "with N. Alechina and B. Logan, in DALT 3, LNAI 3904, Springer, pp. 141–154"
+    topics: ["Epistemology"]
+    type: "article"
+
+  - title: "Pictures and Nonsense"
+    year: 2006
+    publication: "Philosophy Now 58: 7–9"
+    topics: ["Philosophy of Language"]
+    type: "article"
+
+  - title: "Modelling Communicating Agents in Timed Reasoning Logics"
+    year: 2004
+    publication: "with N. Alechina and B. Logan, in Logics in Artificial Intelligence, LNAI 3225, Springer, pp. 95–107"
+    topics: ["Logic", "Epistemology"]
+    type: "article"
+
+  - title: "Fiction, Ficta and Indexicals"
+    year: 2003
+    publication: "with Eros Corazza, Dialectica 52: 121–136"
+    topics: ["Philosophy of Language"]
+    type: "article"
+
+  - title: "Discourse Context and Indexicality"
+    year: 2003
+    publication: "In Modelling and Using Context, ed. Carbonell and Siekmann, LNAI 2680, Springer, pp. 356–368"
+    topics: ["Philosophy of Language"]
+    type: "article"
+
+reviews:
+  - title: "Review of Theodore Sider, The Tools of Metaphysics and the Metaphysics of Science"
+    year: 2021
+    publication: "Journal of Philosophy 118(1): 51–55"
+    link: "https://philpapers.org/rec/JAGROTS"
+    topics: ["Metaphysics", "Grounding & Fundamentality"]
+    type: "review"
+
+  - title: "Impossible Worlds"
+    year: 2018
+    publication: "with Franz Berto, Stanford Encyclopedia of Philosophy (updated 2022, 2023)"
+    link: "https://plato.stanford.edu/entries/impossible-worlds/"
+    topics: ["Impossible Worlds", "Modality"]
+    type: "encyclopedia"
+
+  - title: "Supervenience"
+    year: 2018
+    publication: "Routledge Encyclopedia of Philosophy"
+    link: "https://philpapers.org/rec/JAGSUP-2"
+    topics: ["Metaphysics"]
+    type: "encyclopedia"
+
+  - title: "Review of Douglas Edwards, The Metaphysics of Truth"
+    year: 2018
+    publication: "Mind"
+    link: "https://philpapers.org/rec/JAGRODE-3"
+    topics: ["Metaphysics"]
+    type: "review"
+
+  - title: "Review of Jonathan Tallant, Truth and the World: An Explanationist Theory"
+    year: 2018
+    publication: "Notre Dame Philosophical Reviews"
+    link: "https://philpapers.org/rec/JAGROJT"
+    topics: ["Metaphysics", "Truthmaker Semantics"]
+    type: "review"
+
+  - title: "Transworld Identity"
+    year: 2013
+    publication: "with Penelope Mackie, Stanford Encyclopedia of Philosophy (updated 2017, 2023)"
+    link: "https://plato.stanford.edu/entries/identity-transworld/"
+    topics: ["Modality", "Metaphysics"]
+    type: "encyclopedia"
+
+  - title: "Review of Douglas Edwards, Properties"
+    year: 2015
+    publication: "Australasian Journal of Philosophy"
+    link: "https://philpapers.org/rec/JAGROP-2"
+    topics: ["Metaphysics"]
+    type: "review"
+
+  - title: "Review of Joe Salerno (ed.), New Essays on the Knowability Paradox"
+    year: 2010
+    publication: "Journal of Logic, Language & Information 19(3): 383–387"
+    link: "https://philpapers.org/rec/JAGROJ"
+    topics: ["Epistemology", "Logic"]
+    type: "review"
+
+  - title: "Review of Jonathan A. Waskan, Models and Cognition"
+    year: 2009
+    publication: "Mind 118: 220–225"
+    link: "https://philpapers.org/rec/JAGROJW"
+    topics: ["Philosophy of Mind", "Epistemology"]
+    type: "review"
+
+  - title: "Review of Ross Brady, Universal Logic"
+    year: 2007
+    publication: "Studia Logica 87(2): 359–362"
+    link: "https://philpapers.org/rec/JAGRORB"
+    topics: ["Relevant Logic", "Logic"]
+    type: "review"
