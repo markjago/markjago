@@ -1,0 +1,60 @@
+<!-- Contact form (client-side only - sends nothing yet). Needs a form service + privacy notice before use.
+     Also needs the form handler from the original main.js (see main.js history / later/contact-form.js). -->
+      <div class="contact__form-wrap" id="contactWrap">
+        <form class="contact__form" id="contactForm" novalidate>
+
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required autocomplete="name" placeholder="Your name" />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" />
+          </div>
+
+          <div class="field">
+            <label for="level">Level of study</label>
+            <select id="level" name="level" required>
+              <option value="" disabled selected>Select a level</option>
+              <option value="undergraduate">Undergraduate</option>
+              <option value="postgraduate">Postgraduate</option>
+              <option value="phd">PhD</option>
+              <option value="adult">Adult learner</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject of interest</label>
+            <input id="subject" name="subject" type="text" placeholder="e.g. Modal logic, Kant&rsquo;s ethics" />
+          </div>
+
+          <div class="field field--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="A few lines about what you&rsquo;d like to work on, your goals, and any deadlines."></textarea>
+          </div>
+
+          <div class="contact__submit">
+            <span class="contact__submit-note">Replies usually within one working day</span>
+            <button type="submit" class="btn btn--bone btn--lg">
+              Send enquiry
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" /><path d="m12 5 7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+
+        </form>
+
+        <div class="contact__thanks" id="contactThanks" role="status" aria-live="polite">
+          <div class="contact__thanks-tick" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 6 9 17l-5-5" />
+            </svg>
+          </div>
+          <h3>Thank you &mdash; <em>your message is on its way.</em></h3>
+          <p>I&rsquo;ll be in touch personally, usually within one working day. In the meantime, do feel free to browse the YouTube channel.</p>
+        </div>
+      </div>
+

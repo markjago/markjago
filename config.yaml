@@ -1,3 +1,12 @@
 # config.yaml
 baseURL: https://www.markjago.net/
 title: Mark Jago
+
+# Private tutoring is a standalone static site (static/tutoring/), not a Hugo page,
+# so its menu entry lives here. Weight places it after the glossary (60).
+menus:
+  main:
+    - name: Private Tutoring
+      title: Private Tutoring
+      url: /tutoring/
+      weight: 70
