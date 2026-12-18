@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a Hugo-based personal academic website for philosopher Mark Jago (www.markjago.net). The site showcases books, articles, teaching materials, research projects, and educational videos.
 
-The git remote is `markjago/markjago` on GitHub. Pushing to `main` triggers the GitHub Action, which builds the site and deploys `public/` to the `html` branch.
+The git remote is `markjago/markjago` on GitHub. `main` holds the site source. Pushing to `main` runs [.github/workflows/hugo.yml](.github/workflows/hugo.yml), which builds with Hugo and publishes via GitHub Pages (Pages source: GitHub Actions). Never commit `public/`.
 
 ## Build and Development Commands
 
@@ -29,10 +29,7 @@ rm -rf public/ && hugo
 
 ## Deployment
 
-The site is deployed to GitHub Pages from the `html` branch. After building:
-1. Build the site with `hugo`
-2. The `public/` directory contains the generated HTML
-3. Deploy by pushing the `public/` contents to the `html` branch
+Push to `main`. The GitHub Action builds the site with Hugo 0.140.2 and deploys it to GitHub Pages (custom domain www.markjago.net, set in the repo's Pages settings). Check progress in the repo's Actions tab. There is no manual deploy step; the old `html` branch is no longer used.
 
 ## Site Architecture
 

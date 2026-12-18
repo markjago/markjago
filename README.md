@@ -1,1 +1,3 @@
-This repository contains the HUGO source files for our project website. The website itself is hosted via GitHub pages from the `html` branch.
+# markjago.net
+
+Hugo source for www.markjago.net. Pushing to `main` builds the site and publishes it with GitHub Pages (see `.github/workflows/hugo.yml`). Preview locally with `hugo server`.
