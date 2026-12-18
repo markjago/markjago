@@ -1,0 +1,12 @@
+<header class="page-head">
+  <div class="container">
+    <ol class="crumbs mono-label" aria-label="Breadcrumb">
+      <li><a href="/">Home</a></li>
+      <li aria-current="page">{{ .Title }}</li>
+    </ol>
+    <h1 class="display-lg">{{ .Params.heading | default .Title | safeHTML }}</h1>
+    {{- with (.Params.subtitle | default .Params.about) }}
+    <p class="page-head__lede body-lg">{{ . }}</p>
+    {{- end }}
+  </div>
+</header>

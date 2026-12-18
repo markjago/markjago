@@ -1,0 +1,10 @@
+<div class="videos">
+  {{- range sort . "title" "asc" }}
+  <figure class="video">
+    <div class="video__frame">
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ .YTID }}" title="{{ .title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <figcaption class="video__title">{{ .title }}</figcaption>
+  </figure>
+  {{- end }}
+</div>

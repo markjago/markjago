@@ -3,7 +3,7 @@
 {{ $sortedArticles := sort $allArticles "year" "desc" }}
 
 <!-- Topic Filter Buttons -->
-<div class="article-filters">
+<div class="article-filters" role="group" aria-label="Filter by topic">
   <button class="topic-btn active" data-topic="all">All Articles</button>
   <button class="topic-btn" data-topic="Logic">Logic</button>
   <button class="topic-btn" data-topic="Metaphysics">Metaphysics</button>
@@ -29,7 +29,7 @@
     {{ $topicsJSON := .topics | jsonify }}
     <div class="article-item" data-topics='{{ $topicsJSON }}'>
       {{ if .link }}
-        <a href="{{ .link }}" target="_blank">
+        <a href="{{ .link }}" target="_blank" rel="noopener">
           <span class="paper_title">{{ .title }}</span>
         </a>
       {{ else }}
@@ -39,7 +39,7 @@
         <p class="paper_details">
           {{ .publication | safeHTML }}
           {{ if .link }}
-            <a href="{{ .link }}" target="_blank" class="philpapers-link">[PhilPapers]</a>
+            
           {{ end }}
         </p>
       {{ end }}

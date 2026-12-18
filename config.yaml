@@ -1,12 +1,21 @@
 # config.yaml
 baseURL: https://www.markjago.net/
 title: Mark Jago
+languageCode: en-gb
+
+params:
+  description: "Mark Jago, philosopher and logician at the University of Nottingham: books, articles, research, teaching and the Attic Philosophy YouTube channel."
 
 # Private tutoring is a standalone static site (static/tutoring/), not a Hugo page,
 # so its menu entry lives here. Weight places it after the glossary (60).
 menus:
   main:
-    - name: Private Tutoring
+    - name: Tutoring
       title: Private Tutoring
       url: /tutoring/
       weight: 70
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true

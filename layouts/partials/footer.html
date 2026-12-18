@@ -1,25 +1,31 @@
-{{ define "footer" }}
-
-<div class="container-sm">
-  <div class="container-sm">
-    <div class="row gy-0 gx-4 foot-grid">
-      <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
-        <!-- font awesome icons -->
-        <a href="http://youtube.com/c/AtticPhilosophy" class="fa fa-youtube"></a>
-        <a href="https://scholar.google.com/citations?hl=en&user=D_EmeUMAAAAJ" class="fa fa-google"></a>
-        <a href="https://twitter.com/mark_jago" class="fa fa-twitter"></a>
-        <!--<a href="#" class="fa fa-github"></a>-->
-
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="/" class="footer__brand">{{ partial "mark.html" . }}</a>
+        <p class="footer__blurb">Philosopher and logician at the University of Nottingham. Books, articles, teaching and philosophy videos.</p>
       </div>
-      <div class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
-        </div>
-      <div class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
-        <div class="copyright">
-          <p>&copy; Mark Jago 2022</p>
-          </div>
+      <div>
+        <span class="mono-label">On this site</span>
+        <ul class="footer__links">
+          {{- range site.Menus.main }}
+          <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+          {{- end }}
+        </ul>
+      </div>
+      <div>
+        <span class="mono-label">Elsewhere</span>
+        <ul class="footer__links">
+          <li><a href="https://www.youtube.com/@AtticPhilosophy" target="_blank" rel="noopener">Attic Philosophy on YouTube</a></li>
+          <li><a href="https://philpapers.org/s/Mark%20Jago" target="_blank" rel="noopener">PhilPapers</a></li>
+          <li><a href="https://scholar.google.com/citations?hl=en&amp;user=D_EmeUMAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://truthmakersemantics.xyz" target="_blank" rel="noopener">Truthmaker Semantics</a></li>
+        </ul>
       </div>
     </div>
+    <div class="footer__base">
+      <span>&copy; Mark Jago {{ now.Year }}</span>
+      <span>University of Nottingham</span>
+    </div>
   </div>
-</div>
-
-{{ end }}
+</footer>

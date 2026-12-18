@@ -1,9 +1,10 @@
 {{ define "main" }}
-
-    <div class="container-fluid">
-
-        {{ .Content }}
-
+{{ partial "page-head.html" . }}
+<div class="page-body">
+  <div class="container">
+    <div class="prose{{ if .Params.wide }} prose--wide{{ end }}">
+      {{ .Content }}
     </div>
-
+  </div>
+</div>
 {{ end }}

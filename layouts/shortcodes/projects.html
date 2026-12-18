@@ -1,24 +1,12 @@
-
-
-{{ $projects := sort .Site.Data.projects.main "begin_date" "desc"}}
-
-
-  <div class="row gy-3 gx-4" id="events-list">
-    {{ range $projects }}
-    <div class="col-xs-12 col-sm-12 col-md-4 col-lg-4" id="projects">
-
-      <a href="{{.url}}">
-      <h6> {{ .title }} </h6>
-      </a>
-
-      <!--<p class="small">{{ .begin_date }}<br>
-      </p>-->
-
-      <p>
-      <!--{{ .description | truncate 250 }}-->
-      {{ .description }}
-      </p>
-
-    </div>
-    {{ end }}
-  </div>
+{{ $projects := sort site.Data.projects.main "begin_date" "desc" }}
+<div class="projects">
+  {{- range $projects }}
+  <article class="project">
+    <header class="project__head">
+      {{ with .begin_date }}<span class="mono-label">Since {{ . }}</span>{{ end }}
+      <h2 class="project__title">{{ .title }}</h2>
+    </header>
+    <div class="project__body">{{ replaceRE `\n[ \t]*` "\n\n" .description | markdownify }}</div>
+  </article>
+  {{- end }}
+</div>

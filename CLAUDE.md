@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a Hugo-based personal academic website for philosopher Mark Jago (www.markjago.net). The site showcases books, articles, teaching materials, research projects, and educational videos.
 
-**Important**: This repository's git remote currently points to `truthmakersemantics/truthmakersemantics.github.io`. The actual target repository should be `markjago/markjago` on GitHub. Update the remote before pushing changes.
+The git remote is `markjago/markjago` on GitHub. Pushing to `main` triggers the GitHub Action, which builds the site and deploys `public/` to the `html` branch.
 
 ## Build and Development Commands
 
@@ -47,22 +47,23 @@ Several features use YAML data files in [data/](data/):
 - **[glossary.yaml](data/glossary.yaml)**: Philosophy glossary videos (YouTube embeds)
 - **[projects.yaml](data/projects.yaml)**: Research project descriptions with date ranges
 - **[videos.yaml](data/videos.yaml)**: Video content metadata
-- **[people.yaml](data/people.yaml)**: Contributor/researcher information
+- **[books.yaml](data/books.yaml)**: Books (title, publisher/year, cover image, description)
+- **[articles.yaml](data/articles.yaml)**: Articles with topic tags, used by the filterable Articles page
 
 ### Layout System
 Hugo templates in [layouts/](layouts/):
-- **[baseof.html](layouts/_default/baseof.html)**: Base template with Bootstrap 5.2, Font Awesome icons, and KaTeX math support
-- **[index.html](layouts/index.html)**: Homepage layout showing content preview cards
-- **[preview.html](layouts/_default/preview.html)**: Card preview component used on homepage
-- **[single.html](layouts/_default/single.html)**: Individual page layout
-- **[list.html](layouts/_default/list.html)**: Section listing layout
+- **[baseof.html](layouts/_default/baseof.html)**: Base template (fonts, site CSS, KaTeX when `math: true`)
+- **[index.html](layouts/index.html)**: Homepage: hero with portrait, research blurb, books panel, section cards (ordered by section `weight`) plus a hard-coded Tutoring card
+- **[list.html](layouts/_default/list.html)** / **single.html**: page header partial + `.prose` body; `wide: true` in front matter removes the 70ch text width
+- Partials: nav, footer, page-head, mark (MJ monogram + wordmark), arrow, video-grid
 
 ### Shortcodes
 Custom Hugo shortcodes in [layouts/shortcodes/](layouts/shortcodes/):
 - **glossary**: Renders glossary entries from [glossary.yaml](data/glossary.yaml) as YouTube embeds
 - **projects**: Displays research projects from [projects.yaml](data/projects.yaml)
 - **videos**: Renders video listings from [videos.yaml](data/videos.yaml)
-- **researchers**: Shows researcher profiles from [people.yaml](data/people.yaml)
+- **books**: Renders [books.yaml](data/books.yaml)
+- **articles**: Filterable article list from [articles.yaml](data/articles.yaml)
 
 Usage in content files:
 ```
@@ -71,10 +72,10 @@ Usage in content files:
 ```
 
 ### Styling
-- Bootstrap 5.2 (CDN)
-- Custom CSS: [static/css/custom.css](static/css/custom.css)
-- Responsive design with mobile-specific footer layout
-- Font Awesome icons for UI elements
+- Same design as the tutoring page (Attic Philosophy design system): bone paper, ink text, one deep-teal accent; Newsreader / Geist / Geist Mono.
+- Site CSS: [assets/css/site.css](assets/css/site.css) (fingerprinted by Hugo). No Bootstrap or Font Awesome.
+- Fonts are self-hosted with the tutoring site and shared via `/tutoring/styles/fonts.css`; the home portrait also comes from `static/tutoring/assets/`.
+- Menu labels come from each section's `linkTitle`.
 
 ## Key Features
 
@@ -82,7 +83,7 @@ Usage in content files:
 Pages with `math: true` in front matter include KaTeX for LaTeX math rendering via [layouts/partials/helpers/katex.html](layouts/partials/helpers/katex.html).
 
 ### Responsive Navigation
-JavaScript in [baseof.html](layouts/_default/baseof.html) handles mobile overlay navigation with `openNav()` and `closeNav()` functions.
+[static/js/site.js](static/js/site.js) adds the scrolled-nav background and the mobile menu toggle.
 
 ### Section Weights
 Homepage preview cards are ordered by the `weight` parameter in section front matter. Lower weights appear first.
@@ -108,10 +109,7 @@ Edit the relevant YAML file in [data/](data/):
 - YAML supports multiline strings with `|` for descriptions
 
 ### Book Information
-Books are hardcoded in [content/books/_index.html](content/books/_index.html). To add a book:
-1. Add book cover image to [static/img/](static/img/)
-2. Add a new column div with book details
-3. Follow the existing Bootstrap grid structure (`col-xs-12 col-sm-12 col-md-6 col-lg-4`)
+To add a book, put its cover in [static/img/](static/img/) and add an entry to [data/books.yaml](data/books.yaml). Also update the books list in the home page panel ([layouts/index.html](layouts/index.html)).
 
 ## Configuration
 

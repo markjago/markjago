@@ -1,48 +1,71 @@
 {{ define "main" }}
-
-{{ .Content }}
-
-
-
-<div class="container-sm">
-  <div class="row gy-3 gx-4">
-
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-        <div class="four-square">
-          <p class="dropcaps"><span class="dropcaps">I am a philosopher and logician.</span> I write books and articles, give research talks, teach at the University of Nottingham, and make philosophy videos for my YouTube channel, Attic Philosophy. My work spans metaphysics, language, logic, philosophy of mind, and social philosophy, covering topics from impossible worlds to questions of truth, essence, and how we reason about what cannot be.</p>
-          <p>My recent research centres around three main themes. First, I investigate how we think and reason about impossible situations—things that couldn't possibly be the case but which we can still meaningfully contemplate. Second, I explore questions of truth and truthmaking in metaphysics, asking what makes true statements true and how truth relates to reality. Third, I examine fundamental questions about how the world is ultimately structured, including work on essence, material objects, and the relationships between different levels of reality. I'm also developing ideas about vagueness, relevant logic, and modal accounts of knowledge. Much of this work feeds into Truthmaker Semantics, a framework developed by Kit Fine for understanding meaning and content.</p>
-        </div>
-      </div>
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-        <p>I've published several books with Oxford University Press: <em>The Impossible</em> (2014) on meaningful thought about impossibility, <em>Reality Making</em> (2016, edited) on grounding and fundamentality, <em>What Truth Is</em> (2018) on truthmaking, and <em>Impossible Worlds</em> (2019, with Franz Berto). I'm currently co-writing a textbook on Truthmaker Semantics.</p>
-        <p>Through Attic Philosophy, I bring university-level philosophical discussion to general audiences. The channel features over 100 videos covering core philosophical concepts and debates, with new content added weekly. Whether through academic research, university teaching, or public engagement, my goal is to make philosophy accessible, rigorous, and relevant to the questions that matter most.</p>
-      </div>
-  </div>
-</div>
-
-
-<div class="container-sm">
-  <div class="row gy-3 gx-4">
-    {{ range .Data.Pages.ByWeight }}
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-    {{ .Render "preview" }}
+<header class="hero">
+  <div class="hero__inner container">
+    <div class="hero__copy">
+      <span class="mono-label section-marker">Philosopher &amp; logician · University of Nottingham</span>
+      <h1 class="hero__headline display-xl">Mark <em>Jago</em></h1>
+      <p class="hero__lede body-lg">I write books and articles, give research talks, teach at the University of Nottingham, and make philosophy videos for my YouTube channel, <em>Attic Philosophy</em>.</p>
     </div>
-    {{ end }}
-    {{/* Private tutoring: a standalone static site in static/tutoring/, so it has no Hugo page to render a card from */}}
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-      <div class="box">
-        <div class="box-header">
-          <h4> Private Tutoring</h4>
-        </div>
-        <div class="box-body">
-          <p>
-            One-to-one tuition in philosophy and logic, online.
-            <a href="/tutoring/"><span>[&nbsp;More&nbsp;] </span></a>
-          </p>
-        </div>
+    <figure class="portrait">
+      <img src="/tutoring/assets/portrait-960.jpg" srcset="/tutoring/assets/portrait-480.jpg 480w, /tutoring/assets/portrait-960.jpg 960w" sizes="(max-width: 880px) 320px, 400px" width="960" height="1200" alt="Black-and-white portrait of Mark Jago">
+    </figure>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="container about__grid">
+    <div class="about__copy">
+      <span class="mono-label section-marker">Research</span>
+      <h2 class="display-lg">Thinking about what <em>cannot be.</em></h2>
+      <div class="about__text">
+        <p>My work spans metaphysics, language, logic, philosophy of mind, and social philosophy, covering topics from impossible worlds to questions of truth, essence, and how we reason about what cannot be.</p>
+        <p>My recent research centres around three main themes. First, I investigate how we think and reason about impossible situations: things that couldn't possibly be the case but which we can still meaningfully contemplate. Second, I explore questions of truth and truthmaking in metaphysics, asking what makes true statements true and how truth relates to reality. Third, I examine fundamental questions about how the world is ultimately structured, including work on essence, material objects, and the relationships between different levels of reality.</p>
+        <p>I'm also developing ideas about vagueness, relevant logic, and modal accounts of knowledge. Much of this work feeds into <a href="https://truthmakersemantics.xyz">Truthmaker Semantics</a>, a framework developed by Kit Fine for understanding meaning and content.</p>
       </div>
     </div>
+    <aside class="panel">
+      <span class="mono-label section-marker">Books</span>
+      <ul class="booklist">
+        <li><a href="/books/"><em>Impossible Worlds</em></a><span>with Franz Berto · Oxford, 2019</span></li>
+        <li><a href="/books/"><em>What Truth Is</em></a><span>Oxford, 2018</span></li>
+        <li><a href="/books/"><em>Reality Making</em></a><span>edited · Oxford, 2016</span></li>
+        <li><a href="/books/"><em>The Impossible</em></a><span>Oxford, 2014</span></li>
+      </ul>
+      <div class="panel__foot body-sm">
+        <p>I'm currently co-writing a textbook on Truthmaker Semantics.</p>
+        <p>Through <a href="/videos/">Attic Philosophy</a> I bring university-level philosophy to a general audience, with over 100 videos on core concepts and debates. Whether through research, university teaching, or public engagement, my goal is to make philosophy accessible, rigorous, and relevant to the questions that matter most.</p>
+      </div>
+    </aside>
   </div>
-</div>
+</section>
 
+<section class="explore">
+  <div class="container">
+    <div class="explore__head">
+      <div>
+        <span class="mono-label section-marker">Explore</span>
+        <h2 class="display-lg">Around the <em>site.</em></h2>
+      </div>
+    </div>
+    <div class="cards">
+      {{- $n := 0 }}
+      {{- range $i, $s := site.Sections.ByWeight }}
+      {{- $n = add $i 1 }}
+      <a class="card" href="{{ $s.RelPermalink }}">
+        <span class="card__num">{{ printf "%02d" $n }}</span>
+        <h3 class="card__title">{{ $s.Title }}</h3>
+        <p class="card__desc">{{ $s.Params.about }}</p>
+        <span class="card__more">Open {{ lower ($s.LinkTitle) }}{{ partial "arrow.html" }}</span>
+      </a>
+      {{- end }}
+      {{/* Private tutoring is a standalone static site in static/tutoring/, so it has no Hugo page. */}}
+      <a class="card card--teal" href="/tutoring/">
+        <span class="card__num">{{ printf "%02d" (add $n 1) }}</span>
+        <h3 class="card__title">Private Tutoring</h3>
+        <p class="card__desc">One-to-one tuition in philosophy and logic, online, for undergraduates, postgraduates and adult learners.</p>
+        <span class="card__more">Visit the tutoring site{{ partial "arrow.html" }}</span>
+      </a>
+    </div>
+  </div>
+</section>
 {{ end }}

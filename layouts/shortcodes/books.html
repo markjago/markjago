@@ -1,0 +1,12 @@
+<div class="books">
+  {{- range site.Data.books.main }}
+  <article class="book">
+    <div class="book__cover"><img src="{{ .img }}" alt="Cover of {{ .title }}" loading="lazy"></div>
+    <div class="book__body">
+      <span class="mono-label">{{ .published }}</span>
+      <h2 class="book__title">{{ .title }}</h2>
+      {{ .description | markdownify }}
+    </div>
+  </article>
+  {{- end }}
+</div>
