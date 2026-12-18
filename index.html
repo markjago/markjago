@@ -1,382 +1,190 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
+<html lang="en-GB">
+  <head>
 	<meta name="generator" content="Hugo 0.140.2">
-        <meta charset="UTF-8">
-        <meta name="description"
-              content="Mark Jago">
-        <meta name="author"
-              content="Mark Jago">
-        <meta name="viewport"
-              content="width=device-width, initial-scale=1.0, user-scalable=yes">
-        <title>Mark Jago</title>
-        <link rel="icon"
-              type="image/png"
-              href="data:image/png;base64,">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-0evHe/X+R7YkIZDRvuzKMRqM+OrBnVFBL6DOitfPri4tjfHxaWutUpFmBp4vmVor" crossorigin="anonymous">
-        
-        <link href="/css/custom.css" rel="stylesheet">
-        
-        <script src="https://kit.fontawesome.com/1d773f205f.js" crossorigin="anonymous"></script>
-
-        <script>
-            function showDiv() {
-        var x = document.getElementById("menu-items");
-        if (x.style.display === "none") {
-        x.style.display = "inline-flex";
-        } else {
-        x.style.display = "none";
-        }
-        }
-
-         
-        function openNav() {
-          document.getElementById("myNav").style.height = "100%";
-          document.getElementById("showNavButton").style.display = "none";
-          document.getElementById("hideNavButton").style.display = "block";
-        }
-
-         
-        function closeNav() {
-          document.getElementById("myNav").style.height = "0%";
-          document.getElementById("hideNavButton").style.display = "none";
-          document.getElementById("showNavButton").style.display = "block";
-        }
-
-            </script>
-
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.css">
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/katex.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.0/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body);"></script>
-
-<script>
-  let macros = {
-
-    '\\ETM': '{\\mathrel{\\small\\mkern5pt\\mathclap{\\parallel}{-}}\\mkern2pt}',
-    '\\EFM': '{\\mathrel{\\small\\mkern2pt{-}\\mathclap{\\parallel}}\\mkern5pt}',
-    '\\ITM': '{\\mathrel{\\small\\mkern5pt\\mathclap{\\parallel}{>}}\\mkern2pt}',
-    '\\IFM': '{\\mathrel{\\small\\mkern2pt{<}\\mathclap{\\parallel}}\\mkern5pt}',
-
-
- };
-    document.addEventListener("DOMContentLoaded", function() {
-        renderMathInElement(document.body, {
-            delimiters: [
-                {left: "$$", right: "$$", display: true},
-                {left: "\\[", right: "\\]", display: true},
-                {left: "$", right: "$", display: false}
-            ],
-            macros: macros,
-        });
-    });
-</script>
-<style>
- 
-</style>
-
-        
-        
-        
-    </head>
-    <body>
-
-      
-
-
-
-
-
-<nav class="header navbar sticky-top">
-    <div class="container-fluid px-5">
-      <div class="container-sm">
-        
-
-        
-
-
-
-
-
-        <div class="container-sm">
-                <a class="menu-title header-TMS" href="/"> ⊩ </a>
-                <a id="showNavButton" class="menu-title menu-button" onclick="openNav()"><i class="fa-solid fa-angles-down"></i></a>
-                <a id="hideNavButton" class="menu-title menu-button" onclick="closeNav()"><i class="fa-solid fa-angles-up"></i></a>
-        </div>
-      </div>
-    </div>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mark Jago · Philosopher &amp; logician</title>
+    <meta name="description" content="Mark Jago, philosopher and logician at the University of Nottingham: books, articles, research, teaching and the Attic Philosophy YouTube channel.">
+    <meta name="author" content="Mark Jago">
+    <link rel="canonical" href="https://www.markjago.net/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mark Jago">
+    <meta property="og:description" content="Mark Jago, philosopher and logician at the University of Nottingham: books, articles, research, teaching and the Attic Philosophy YouTube channel.">
+    <meta property="og:url" content="https://www.markjago.net/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23215a66'/%3E%3Ctext x='32' y='43' font-size='30' font-style='italic' text-anchor='middle' fill='%23faf7f1' font-family='Georgia,serif'%3EMJ%3C/text%3E%3C/svg%3E">
+    
+    <link rel="stylesheet" href="/tutoring/styles/fonts.css">
+    
+    <link rel="stylesheet" href="/css/site.ed9830102b94674645774693a229fde6b81eaa94da2340d0f2df28600943dce1.css" integrity="sha256-7ZgwECuUZ0ZFd0aToin95rgeqpTaI0DQ8t8oYAlD3OE=">
+    <script src="/js/site.js" defer></script>
+    
+  </head>
+  <body>
+    <a class="sr-only" href="#content">Skip to content</a>
+    <nav class="nav" id="nav" aria-label="Primary">
+  <div class="nav__inner container-wide">
+    <a href="/" class="nav__mark" aria-label="Mark Jago: home"><span class="glyph" aria-hidden="true">MJ</span>
+<span class="nav__word">Mark <em>Jago</em></span>
+</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="/books/">Books</a></li>
+      <li><a href="/articles/">Articles</a></li>
+      <li><a href="/projects/">Projects</a></li>
+      <li><a href="/teaching/">Teaching</a></li>
+      <li><a href="/videos/">Videos</a></li>
+      <li><a href="/glossary/">Glossary</a></li>
+      <li><a href="/tutoring/">Tutoring</a></li>
+    </ul>
+    <button class="nav__menu-btn" id="navMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+      <span class="nav__menu-btn-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+  </div>
 </nav>
 
-
-
-<div id="myNav" class="overlay">
-
-  
-  <div class="overlay-content">
-    
-      <div class="menu-item">
-      <a class="nav-link link-secondary" href="/books/">Books</a>
-      </div>
-    
-      <div class="menu-item">
-      <a class="nav-link link-secondary" href="/articles/">Academic Articles</a>
-      </div>
-    
-      <div class="menu-item">
-      <a class="nav-link link-secondary" href="/projects/">Research Projects</a>
-      </div>
-    
-      <div class="menu-item">
-      <a class="nav-link link-secondary" href="/teaching/">University Teaching</a>
-      </div>
-    
-      <div class="menu-item">
-      <a class="nav-link link-secondary" href="/videos/">Attic Philosophy</a>
-      </div>
-    
-      <div class="menu-item">
-      <a class="nav-link link-secondary" href="/glossary/">Philosophy Glossary</a>
-      </div>
-    
-      <div class="menu-item">
-      <a class="nav-link link-secondary" href="/tutoring/">Private Tutoring</a>
-      </div>
-    
+    <main id="content">
+      
+<header class="hero">
+  <div class="hero__inner container">
+    <div class="hero__copy">
+      <span class="mono-label section-marker">Philosopher &amp; logician · University of Nottingham</span>
+      <h1 class="hero__headline display-xl">Mark <em>Jago</em></h1>
+      <p class="hero__lede body-lg">I write books and articles, give research talks, teach at the University of Nottingham, and make philosophy videos for my YouTube channel, <em>Attic Philosophy</em>.</p>
+    </div>
+    <figure class="portrait">
+      <img src="/tutoring/assets/portrait-960.jpg" srcset="/tutoring/assets/portrait-480.jpg 480w, /tutoring/assets/portrait-960.jpg 960w" sizes="(max-width: 880px) 320px, 400px" width="960" height="1200" alt="Black-and-white portrait of Mark Jago">
+    </figure>
   </div>
+</header>
 
-</div>
-
-
-
-
-
-        <header class="container-sm">
-            <div class="container-sm">
-                <div class="row gy-4 gx-0">
-                    <div class="col-lg-12">
-                        <div class="my-2">
-                            <p class="title">Mark Jago</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <section class="container py-1" id="content">
-            
-
-
-
-
-
-<div class="container-sm">
-  <div class="row gy-3 gx-4">
-
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-        <div class="four-square">
-          <p class="dropcaps"><span class="dropcaps">I am a philosopher and logician.</span> I write books and articles, give research talks, teach at the University of Nottingham, and make philosophy videos for my YouTube channel, Attic Philosophy. My work spans metaphysics, language, logic, philosophy of mind, and social philosophy, covering topics from impossible worlds to questions of truth, essence, and how we reason about what cannot be.</p>
-          <p>My recent research centres around three main themes. First, I investigate how we think and reason about impossible situations—things that couldn't possibly be the case but which we can still meaningfully contemplate. Second, I explore questions of truth and truthmaking in metaphysics, asking what makes true statements true and how truth relates to reality. Third, I examine fundamental questions about how the world is ultimately structured, including work on essence, material objects, and the relationships between different levels of reality. I'm also developing ideas about vagueness, relevant logic, and modal accounts of knowledge. Much of this work feeds into Truthmaker Semantics, a framework developed by Kit Fine for understanding meaning and content.</p>
-        </div>
+<section class="about" id="about">
+  <div class="container about__grid">
+    <div class="about__copy">
+      <span class="mono-label section-marker">Research</span>
+      <h2 class="display-lg">Thinking about what <em>cannot be.</em></h2>
+      <div class="about__text">
+        <p>My work spans metaphysics, language, logic, philosophy of mind, and social philosophy, covering topics from impossible worlds to questions of truth, essence, and how we reason about what cannot be.</p>
+        <p>My recent research centres around three main themes. First, I investigate how we think and reason about impossible situations: things that couldn't possibly be the case but which we can still meaningfully contemplate. Second, I explore questions of truth and truthmaking in metaphysics, asking what makes true statements true and how truth relates to reality. Third, I examine fundamental questions about how the world is ultimately structured, including work on essence, material objects, and the relationships between different levels of reality.</p>
+        <p>I'm also developing ideas about vagueness, relevant logic, and modal accounts of knowledge. Much of this work feeds into <a href="https://truthmakersemantics.xyz">Truthmaker Semantics</a>, a framework developed by Kit Fine for understanding meaning and content.</p>
       </div>
-      <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-        <p>I've published several books with Oxford University Press: <em>The Impossible</em> (2014) on meaningful thought about impossibility, <em>Reality Making</em> (2016, edited) on grounding and fundamentality, <em>What Truth Is</em> (2018) on truthmaking, and <em>Impossible Worlds</em> (2019, with Franz Berto). I'm currently co-writing a textbook on Truthmaker Semantics.</p>
-        <p>Through Attic Philosophy, I bring university-level philosophical discussion to general audiences. The channel features over 100 videos covering core philosophical concepts and debates, with new content added weekly. Whether through academic research, university teaching, or public engagement, my goal is to make philosophy accessible, rigorous, and relevant to the questions that matter most.</p>
+    </div>
+    <aside class="panel">
+      <span class="mono-label section-marker">Books</span>
+      <ul class="booklist">
+        <li><a href="/books/"><em>Impossible Worlds</em></a><span>with Franz Berto · Oxford, 2019</span></li>
+        <li><a href="/books/"><em>What Truth Is</em></a><span>Oxford, 2018</span></li>
+        <li><a href="/books/"><em>Reality Making</em></a><span>edited · Oxford, 2016</span></li>
+        <li><a href="/books/"><em>The Impossible</em></a><span>Oxford, 2014</span></li>
+      </ul>
+      <div class="panel__foot body-sm">
+        <p>I'm currently co-writing a textbook on Truthmaker Semantics.</p>
+        <p>Through <a href="/videos/">Attic Philosophy</a> I bring university-level philosophy to a general audience, with over 100 videos on core concepts and debates. Whether through research, university teaching, or public engagement, my goal is to make philosophy accessible, rigorous, and relevant to the questions that matter most.</p>
       </div>
+    </aside>
   </div>
-</div>
+</section>
 
-
-<div class="container-sm">
-  <div class="row gy-3 gx-4">
-    
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-    <div class="box">
-        <div class="box-header">
-          <h4> Books</h4>
-        </div>
-        <div class="box-body">
-            <p>
-            Information about the books I&#39;ve written, mostly for an academic audience
-            <a href="https://www.markjago.net/books/" class="">
-                <span class="">[&nbsp;More&nbsp;] </span>
-            </a>
-
-            </p>
-        </div>
-</div>
-
-    </div>
-    
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-    <div class="box">
-        <div class="box-header">
-          <h4> Academic Articles</h4>
-        </div>
-        <div class="box-body">
-            <p>
-            Journal papers and book chapters
-            <a href="https://www.markjago.net/articles/" class="">
-                <span class="">[&nbsp;More&nbsp;] </span>
-            </a>
-
-            </p>
-        </div>
-</div>
-
-    </div>
-    
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-    <div class="box">
-        <div class="box-header">
-          <h4> Research Projects</h4>
-        </div>
-        <div class="box-body">
-            <p>
-            What I&#39;m working on.
-            <a href="https://www.markjago.net/projects/" class="">
-                <span class="">[&nbsp;More&nbsp;] </span>
-            </a>
-
-            </p>
-        </div>
-</div>
-
-    </div>
-    
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-    <div class="box">
-        <div class="box-header">
-          <h4> University Teaching</h4>
-        </div>
-        <div class="box-body">
-            <p>
-            What I teach
-            <a href="https://www.markjago.net/teaching/" class="">
-                <span class="">[&nbsp;More&nbsp;] </span>
-            </a>
-
-            </p>
-        </div>
-</div>
-
-    </div>
-    
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-    <div class="box">
-        <div class="box-header">
-          <h4> Attic Philosophy</h4>
-        </div>
-        <div class="box-body">
-            <p>
-            My YouTube channel, bringing University-level philosophical discussion to a general audience. Here you&#39;ll find accessible philosophical discussion and teaching videos aimed at undergraduates.
-            <a href="https://www.markjago.net/videos/" class="">
-                <span class="">[&nbsp;More&nbsp;] </span>
-            </a>
-
-            </p>
-        </div>
-</div>
-
-    </div>
-    
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-    <div class="box">
-        <div class="box-header">
-          <h4> Philosophy Glossary</h4>
-        </div>
-        <div class="box-body">
-            <p>
-            A-Z video explainers of the difficult concepts and &#39;isms&#39; that crop up in philosophy.
-            <a href="https://www.markjago.net/glossary/" class="">
-                <span class="">[&nbsp;More&nbsp;] </span>
-            </a>
-
-            </p>
-        </div>
-</div>
-
-    </div>
-    
-    
-    <div class="col-xs-12 col-sm-12 col-md-6 col-lg-6">
-      <div class="box">
-        <div class="box-header">
-          <h4> Private Tutoring</h4>
-        </div>
-        <div class="box-body">
-          <p>
-            One-to-one tuition in philosophy and logic, online.
-            <a href="/tutoring/"><span>[&nbsp;More&nbsp;] </span></a>
-          </p>
-        </div>
+<section class="explore">
+  <div class="container">
+    <div class="explore__head">
+      <div>
+        <span class="mono-label section-marker">Explore</span>
+        <h2 class="display-lg">Around the <em>site.</em></h2>
       </div>
+    </div>
+    <div class="cards">
+      <a class="card" href="/books/">
+        <span class="card__num">01</span>
+        <h3 class="card__title">Books</h3>
+        <p class="card__desc">Information about the books I&#39;ve written, mostly for an academic audience</p>
+        <span class="card__more">Open books<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</span>
+      </a>
+      <a class="card" href="/articles/">
+        <span class="card__num">02</span>
+        <h3 class="card__title">Academic Articles</h3>
+        <p class="card__desc">Journal papers and book chapters</p>
+        <span class="card__more">Open articles<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</span>
+      </a>
+      <a class="card" href="/projects/">
+        <span class="card__num">03</span>
+        <h3 class="card__title">Research Projects</h3>
+        <p class="card__desc">What I&#39;m working on.</p>
+        <span class="card__more">Open projects<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</span>
+      </a>
+      <a class="card" href="/teaching/">
+        <span class="card__num">04</span>
+        <h3 class="card__title">University Teaching</h3>
+        <p class="card__desc">What I teach</p>
+        <span class="card__more">Open teaching<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</span>
+      </a>
+      <a class="card" href="/videos/">
+        <span class="card__num">05</span>
+        <h3 class="card__title">Attic Philosophy</h3>
+        <p class="card__desc">My YouTube channel, bringing University-level philosophical discussion to a general audience. Here you&#39;ll find accessible philosophical discussion and teaching videos aimed at undergraduates.</p>
+        <span class="card__more">Open videos<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</span>
+      </a>
+      <a class="card" href="/glossary/">
+        <span class="card__num">06</span>
+        <h3 class="card__title">Philosophy Glossary</h3>
+        <p class="card__desc">A-Z video explainers of the difficult concepts and &#39;isms&#39; that crop up in philosophy.</p>
+        <span class="card__more">Open glossary<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</span>
+      </a>
+      
+      <a class="card card--teal" href="/tutoring/">
+        <span class="card__num">07</span>
+        <h3 class="card__title">Private Tutoring</h3>
+        <p class="card__desc">One-to-one tuition in philosophy and logic, online, for undergraduates, postgraduates and adult learners.</p>
+        <span class="card__more">Visit the tutoring site<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+</span>
+      </a>
     </div>
   </div>
-</div>
+</section>
 
-
-
-            <div class="spacer"></div>
-        </section>
-
-
-          
-        <footer class="fixed-bottom d-none d-md-block py-0 footer">
-          
-
-<div class="container-sm">
-  <div class="container-sm">
-    <div class="row gy-0 gx-4 foot-grid">
-      <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
-        
-        <a href="http://youtube.com/c/AtticPhilosophy" class="fa fa-youtube"></a>
-        <a href="https://scholar.google.com/citations?hl=en&user=D_EmeUMAAAAJ" class="fa fa-google"></a>
-        <a href="https://twitter.com/mark_jago" class="fa fa-twitter"></a>
-        
-
+    </main>
+    <footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a href="/" class="footer__brand"><span class="glyph" aria-hidden="true">MJ</span>
+<span class="nav__word">Mark <em>Jago</em></span>
+</a>
+        <p class="footer__blurb">Philosopher and logician at the University of Nottingham. Books, articles, teaching and philosophy videos.</p>
       </div>
-      <div class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
-        </div>
-      <div class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
-        <div class="copyright">
-          <p>&copy; Mark Jago 2022</p>
-          </div>
+      <div>
+        <span class="mono-label">On this site</span>
+        <ul class="footer__links">
+          <li><a href="/books/">Books</a></li>
+          <li><a href="/articles/">Articles</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/teaching/">Teaching</a></li>
+          <li><a href="/videos/">Videos</a></li>
+          <li><a href="/glossary/">Glossary</a></li>
+          <li><a href="/tutoring/">Tutoring</a></li>
+        </ul>
       </div>
-    </div>
-  </div>
-</div>
-
-
-            <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
-            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.min.js" integrity="sha384-kjU+l4N0Yf4ZOJErLsIcvOU2qSb74wXpOhqTvwVx3OElZRweTnQ6d31fXEoRD1Jy" crossorigin="anonymous"></script>
-        </footer>
-        <footer class="d-block d-md-none py-0 footer">
-          
-
-<div class="container-sm">
-  <div class="container-sm">
-    <div class="row gy-0 gx-4 foot-grid">
-      <div class="col-xs-6 col-sm-6 col-md-6 col-lg-6">
-        
-        <a href="http://youtube.com/c/AtticPhilosophy" class="fa fa-youtube"></a>
-        <a href="https://scholar.google.com/citations?hl=en&user=D_EmeUMAAAAJ" class="fa fa-google"></a>
-        <a href="https://twitter.com/mark_jago" class="fa fa-twitter"></a>
-        
-
-      </div>
-      <div class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
-        </div>
-      <div class="col-xs-6 col-sm-6 col-md-3 col-lg-3">
-        <div class="copyright">
-          <p>&copy; Mark Jago 2022</p>
-          </div>
+      <div>
+        <span class="mono-label">Elsewhere</span>
+        <ul class="footer__links">
+          <li><a href="https://www.youtube.com/@AtticPhilosophy" target="_blank" rel="noopener">Attic Philosophy on YouTube</a></li>
+          <li><a href="https://philpapers.org/s/Mark%20Jago" target="_blank" rel="noopener">PhilPapers</a></li>
+          <li><a href="https://scholar.google.com/citations?hl=en&amp;user=D_EmeUMAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://truthmakersemantics.xyz" target="_blank" rel="noopener">Truthmaker Semantics</a></li>
+        </ul>
       </div>
     </div>
+    <div class="footer__base">
+      <span>&copy; Mark Jago 2026</span>
+      <span>University of Nottingham</span>
+    </div>
   </div>
-</div>
+</footer>
 
-
-            <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.5/dist/umd/popper.min.js" integrity="sha384-Xe+8cL9oJa6tN/veChSP7q+mnSPaj5Bcu9mPX5F5xIGE0DVittaqT5lorf0EI7Vk" crossorigin="anonymous"></script>
-            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.min.js" integrity="sha384-kjU+l4N0Yf4ZOJErLsIcvOU2qSb74wXpOhqTvwVx3OElZRweTnQ6d31fXEoRD1Jy" crossorigin="anonymous"></script>
-        </footer>
-    </body>
+  </body>
 </html>
